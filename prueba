@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mundo Camionetas</title>
+</head>
+
+<body bgcolor="#171717" text="white">
+
+<center>
+
+<font color="#D4AF70" size="7" face="Georgia">
+<b>MUNDO CAMIONETAS</b>
+</font>
+
+<p>
+<font color="#C0B8AA" size="3">
+EL MUNDO AUTOMOTRIZ A TU ALCANCE
+</font>
+</p>
+
+<hr color="#D4AF70" width="80%">
+
+<br>
+
+<a href="index.html">INICIO</a> |
+<a href="pickups.html">PICK-UPS</a> |
+<a href="suv.html">SUV</a> |
+<a href="todoterreno.html">TODOTERRENO</a> |
+<a href="familiares.html">FAMILIARES</a> |
+<a href="galeria.html">GALERÍA</a>
+
+<br><br>
+
+<img src="imagenes/portada.jpg" width="850">
+
+<br><br>
+
+<font color="#D4AF70" size="6">
+<b>BIENVENIDO A MUNDO CAMIONETAS</b>
+</font>
+
+<p>
+Descubre diferentes marcas, modelos y estilos
+de camionetas en un solo lugar.
+</p>
+
+<p>
+Conoce sus características y encuentra
+el vehículo que más te guste.
+</p>
+
+<hr color="#D4AF70" width="80%">
+
+<h2><font color="#D4AF70">EXPLORA NUESTRAS CATEGORÍAS</font></h2>
+
+<p><a href="pickups.html">Conoce las Pick-ups</a></p>
+<p><a href="suv.html">Conoce las SUV</a></p>
+<p><a href="todoterreno.html">Conoce las Todoterreno</a></p>
+<p><a href="familiares.html">Conoce las Familiares</a></p>
+<p><a href="galeria.html">Visita nuestra galería</a></p>
+
+<br>
+
+<hr color="#D4AF70">
+
+<p>
+<font color="#C0B8AA" size="2">
+MUNDO CAMIONETAS © 2026
+</font>
+</p>
+
+</center>
+</body>
+</html>
